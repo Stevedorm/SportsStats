@@ -1,7 +1,3 @@
-# SportsStats
-A repo that pulls statistics of current NFL games and players to help with Fanstasy Football and sports betting.
-
-
 # Fantasy HQ — NFL data integration starter
 
 This version replaces the static sample player list with a small local Express API.
