@@ -37,6 +37,8 @@ The `dev` command starts both Vite (frontend) and Express (API on port 3001).
 
 
 
+# Bloat added upon vite install below, keeping temporarily
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
