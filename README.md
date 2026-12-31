@@ -22,7 +22,7 @@ The `dev` command starts both Vite (frontend) and Express (API on port 3001).
 
 ## Important limitations in this build
 - The projection is a transparent baseline blending the last five-game average and season average. It is not a trained or validated predictive model.
-- Matchup grades are placeholders for the next phase; the current grade is only a coarse score-band label, not an opponent-adjusted grade.
+- Matchup grades rank how many fantasy points each defense has allowed to that position this season. Rank 1 is the softest matchup. The projection scales a recent-form baseline by that rate and is still not a trained model.
 - Stadium coordinates and roof types are a maintained lookup table. Retractable/covered venues are not treated as fully open-air weather environments.
 - The app requests a forecast near kickoff. Open-Meteo's forecast horizon is limited; older game dates may not have a forecast available.
 - nflverse updates vary by dataset and season. Some 2026 records may be incomplete depending on publication timing.
@@ -32,6 +32,7 @@ The `dev` command starts both Vite (frontend) and Express (API on port 3001).
 - `GET /api/players?season=2026`
 - `GET /api/players/:id/gamelogs?season=2026&scoring=ppr|half|standard`
 - `GET /api/games?season=2026`
+- `GET /api/players/:id/outlook?season=2026&scoring=ppr|half|standard`
 - `GET /api/weather?lat=...&lon=...&datetime=...`
 
 
